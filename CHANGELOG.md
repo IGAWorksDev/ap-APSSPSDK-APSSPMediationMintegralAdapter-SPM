@@ -20,12 +20,28 @@
 
 ```swift
 .package(url: "https://github.com/IGAWorksDev/ap-APSSPSDK-APSSPMediationMintegralAdapter-SPM.git",
-         exact: "8010700.0.1")
+         exact: "8010900.0.0")
 ```
 
 > `Other Linker Flags` 에 **`-ObjC`** 추가 필수. 미설정 시 어댑터가 런타임에 인식되지 않습니다.
 
 ---
+
+## 8010900.0.0
+
+MintegralAdSDK `8.1.9` 대응
+어댑터 버전 `8.1.9.0`
+APSSPSDK `3.4.0` 이상
+
+2026-11-24
+
+## 8010800.0.0
+
+MintegralAdSDK `8.1.8` 대응
+어댑터 버전 `8.1.8.0`
+APSSPSDK `3.4.0` 이상
+
+2026-11-24
 
 ## 8010700.0.1
 
