@@ -38,7 +38,7 @@
 
 MintegralAdSDK `8.1.9` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -55,7 +55,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.1.8` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -72,7 +72,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.1.7` 대응 · SPM 개별 배포 시작
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -97,7 +97,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.1.6` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -122,7 +122,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.1.5` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -147,7 +147,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.1.4` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -172,7 +172,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.1.3` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -197,7 +197,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.1.2` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -222,7 +222,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.1.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -247,7 +247,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.1.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -272,7 +272,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.0.9` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -297,7 +297,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.0.8` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -322,7 +322,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.0.7` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -347,7 +347,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.0.6` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -372,7 +372,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.0.5` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -397,7 +397,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.0.4` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -422,7 +422,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.0.3` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -447,7 +447,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.0.2` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -472,7 +472,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.0.1` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
@@ -497,7 +497,7 @@ APSSPSDK `3.4.0` 이상
 
 MintegralAdSDK `8.0.0` 대응
 최소 iOS 15.0 (APSSPSDK 3.4.5+ 호환)
-APSSPSDK `3.4.0` 이상
+APSSPSDK `3.4.5` 이상
 
 2026-12-07
 
